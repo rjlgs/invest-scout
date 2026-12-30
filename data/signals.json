@@ -1,58 +1,52 @@
 [
   {
     "ticker": "AAPL",
-    "price": 343.76,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Price Breaks SMA50",
-        "reason": "Price broke below SMA50: 343.76 fell under 345.62",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:42.411512+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:53.829657+00:00"
   },
   {
     "ticker": "MSFT",
-    "price": 463.73,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [],
+    "off_ramp_signals": [
+      {
+        "name": "ADX Trend Fading",
+        "reason": "ADX trend fading: 21.3 -> 19.8 (below weak-trend threshold 20.0)",
+        "weight": 2
+      }
+    ],
     "on_ramp_score": 0,
-    "off_ramp_score": 0,
+    "off_ramp_score": 2,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:42.556664+00:00"
+    "signal_type": "off-ramp",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:54.098568+00:00"
   },
   {
     "ticker": "GOOGL",
-    "price": 290.16,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Price Breaks SMA50",
-        "reason": "Price broke below SMA50: 290.16 fell under 291.28",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:42.662741+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:54.329219+00:00"
   },
   {
     "ticker": "GOOG",
-    "price": 285.76,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -60,156 +54,109 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:42.775194+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:54.552493+00:00"
   },
   {
     "ticker": "AMZN",
-    "price": 274.04,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Stochastic Bearish Cross",
-        "reason": "Stochastic bearish cross in overbought zone: %K 97.9->96.4, %D 97.2->97.7 (overbought threshold 80.0)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:42.873098+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:54.773334+00:00"
   },
   {
     "ticker": "META",
-    "price": 729.11,
+    "price": NaN,
     "on_ramp_signals": [
       {
         "name": "ADX Bullish Trend",
-        "reason": "ADX bullish trend: ADX 25.4 (rising from 24.6) with +DI 29.5 > -DI 14.1",
+        "reason": "ADX bullish trend: ADX 26.1 (rising from 25.4) with +DI 27.4 > -DI 13.1",
         "weight": 2
       }
     ],
-    "off_ramp_signals": [
-      {
-        "name": "Stochastic Bearish Cross",
-        "reason": "Stochastic bearish cross in overbought zone: %K 94.5->90.7, %D 93.7->92.7 (overbought threshold 80.0)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 2,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:42.979320+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:55.065186+00:00"
   },
   {
     "ticker": "NVDA",
-    "price": 141.85,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 141.85 is 11.2% below recent high 159.72 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:43.094367+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:55.313974+00:00"
   },
   {
     "ticker": "TSLA",
-    "price": 385.83,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 385.83 is 10.4% below recent high 430.50 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:43.184927+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:55.611549+00:00"
   },
   {
     "ticker": "AMD",
-    "price": 484.13,
-    "on_ramp_signals": [
-      {
-        "name": "Price Reclaims SMA50",
-        "reason": "Price reclaimed SMA50: 484.13 crossed above 483.88",
-        "weight": 2
-      }
-    ],
+    "price": NaN,
+    "on_ramp_signals": [],
     "off_ramp_signals": [],
-    "on_ramp_score": 2,
+    "on_ramp_score": 0,
     "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:43.274645+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:55.849088+00:00"
   },
   {
     "ticker": "INTC",
-    "price": 58.44,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 58.44 is 8.6% below recent high 63.92 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:43.426885+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:56.102909+00:00"
   },
   {
     "ticker": "CRM",
-    "price": 156.03,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 156.03 dropped 41.31 from recent high 197.34 (>3.0x ATR = 18.97)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 156.03 is 20.9% below recent high 197.34 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
+    "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:43.523802+00:00"
+    "timestamp": "2026-12-30T02:05:56.364332+00:00"
   },
   {
     "ticker": "ORCL",
-    "price": 117.71,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -217,36 +164,25 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:43.639440+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:56.596595+00:00"
   },
   {
     "ticker": "ADBE",
-    "price": 207.25,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 207.25 dropped 25.55 from recent high 232.80 (>3.0x ATR = 21.37)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 207.25 is 11.0% below recent high 232.80 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:43.761517+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:56.824352+00:00"
   },
   {
     "ticker": "NFLX",
-    "price": 64.6,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -254,35 +190,29 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:43.851704+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:57.042387+00:00"
   },
   {
     "ticker": "PYPL",
-    "price": 56.81,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Price Breaks SMA50",
-        "reason": "Price broke below SMA50: 56.81 fell under 57.01",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:43.950540+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:57.263110+00:00"
   },
   {
     "ticker": "CSCO",
-    "price": 132.2,
+    "price": NaN,
     "on_ramp_signals": [
       {
         "name": "ADX Bullish Trend",
-        "reason": "ADX bullish trend: ADX 42.4 (rising from 41.0) with +DI 38.8 > -DI 9.4",
+        "reason": "ADX bullish trend: ADX 43.8 (rising from 42.4) with +DI 36.0 > -DI 8.7",
         "weight": 2
       }
     ],
@@ -292,12 +222,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:44.065642+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:57.502773+00:00"
   },
   {
     "ticker": "AVGO",
-    "price": 404.12,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -306,11 +236,11 @@
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:44.186564+00:00"
+    "timestamp": "2026-12-30T02:05:57.742507+00:00"
   },
   {
     "ticker": "TXN",
-    "price": 295.19,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -318,35 +248,29 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:44.369458+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:58.039952+00:00"
   },
   {
     "ticker": "QCOM",
-    "price": 164.41,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 164.41 is 8.9% below recent high 180.46 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:44.501510+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:58.295867+00:00"
   },
   {
     "ticker": "IBM",
-    "price": 281.79,
+    "price": NaN,
     "on_ramp_signals": [
       {
         "name": "ADX Bullish Trend",
-        "reason": "ADX bullish trend: ADX 26.3 (rising from 25.9) with +DI 28.0 > -DI 14.4",
+        "reason": "ADX bullish trend: ADX 26.7 (rising from 26.3) with +DI 26.0 > -DI 13.3",
         "weight": 2
       }
     ],
@@ -356,12 +280,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:44.684937+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:58.608073+00:00"
   },
   {
     "ticker": "SPY",
-    "price": 738.58,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -369,12 +293,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:44.839699+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:58.934880+00:00"
   },
   {
     "ticker": "QQQ",
-    "price": 678.67,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -382,12 +306,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:44.964147+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:59.189913+00:00"
   },
   {
     "ticker": "IWM",
-    "price": 267.21,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -395,31 +319,25 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:45.097130+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:59.434675+00:00"
   },
   {
     "ticker": "DIA",
-    "price": 504.08,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 21.0 -> 19.6 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
+    "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:45.230554+00:00"
+    "timestamp": "2026-12-30T02:05:59.692473+00:00"
   },
   {
     "ticker": "VTI",
-    "price": 363.99,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -427,12 +345,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:45.361279+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:05:59.945684+00:00"
   },
   {
     "ticker": "VOO",
-    "price": 679.22,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -440,107 +358,77 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:45.477813+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:00.223125+00:00"
   },
   {
     "ticker": "ARKK",
-    "price": 76.01,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 21.1 -> 19.6 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:45.648366+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:00.458412+00:00"
   },
   {
     "ticker": "XLF",
-    "price": 55.98,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Price Breaks SMA50",
-        "reason": "Price broke below SMA50: 55.98 fell under 56.05",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:45.785437+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:00.718570+00:00"
   },
   {
     "ticker": "XLE",
-    "price": 62.3,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 20.0 -> 19.3 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:45.943220+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:00.982237+00:00"
   },
   {
     "ticker": "XLK",
-    "price": 167.34,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 20.3 -> 19.4 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:46.081011+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:01.266119+00:00"
   },
   {
     "ticker": "XLV",
-    "price": 181.35,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Price Breaks SMA50",
-        "reason": "Price broke below SMA50: 181.35 fell under 181.45",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:46.216031+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:01.526790+00:00"
   },
   {
     "ticker": "XLI",
-    "price": 169.66,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -548,31 +436,25 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:46.349839+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:01.780133+00:00"
   },
   {
     "ticker": "XLP",
-    "price": 89.29,
-    "on_ramp_signals": [
-      {
-        "name": "Price Reclaims SMA50",
-        "reason": "Price reclaimed SMA50: 89.29 crossed above 89.12",
-        "weight": 2
-      }
-    ],
+    "price": NaN,
+    "on_ramp_signals": [],
     "off_ramp_signals": [],
-    "on_ramp_score": 2,
+    "on_ramp_score": 0,
     "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:46.511203+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:02.031889+00:00"
   },
   {
     "ticker": "XLY",
-    "price": 118.51,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -580,74 +462,51 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:46.643827+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:02.328634+00:00"
   },
   {
     "ticker": "GLD",
-    "price": 329.02,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 329.02 dropped 23.89 from recent high 352.91 (>3.0x ATR = 18.97)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:46.736378+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:02.538950+00:00"
   },
   {
     "ticker": "SLV",
-    "price": 37.72,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 37.72 dropped 4.83 from recent high 42.55 (>3.0x ATR = 4.15)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 37.72 is 11.4% below recent high 42.55 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:46.847752+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:02.761977+00:00"
   },
   {
     "ticker": "TLT",
-    "price": 79.67,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 79.67 dropped 2.42 from recent high 82.09 (>3.0x ATR = 1.88)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:46.975679+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:03.007307+00:00"
   },
   {
     "ticker": "HYG",
-    "price": 76.29,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -655,12 +514,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.105957+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:03.254663+00:00"
   },
   {
     "ticker": "EEM",
-    "price": 56.77,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -668,55 +527,38 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.236577+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:03.565244+00:00"
   },
   {
     "ticker": "VWO",
-    "price": 52.3,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 52.30 dropped 3.30 from recent high 55.60 (>3.0x ATR = 2.69)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.364345+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:03.821853+00:00"
   },
   {
     "ticker": "JPM",
-    "price": 311.42,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Death Cross",
-        "reason": "Death Cross: SMA50 crossed below SMA200",
-        "weight": 3
-      },
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 311.42 dropped 18.49 from recent high 329.91 (>3.0x ATR = 18.05)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 5,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.532608+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:04.108100+00:00"
   },
   {
     "ticker": "BAC",
-    "price": 47.23,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -724,12 +566,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.683353+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:04.385982+00:00"
   },
   {
     "ticker": "WFC",
-    "price": 79.61,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -737,12 +579,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.840576+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:04.677217+00:00"
   },
   {
     "ticker": "GS",
-    "price": 817.37,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -750,12 +592,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:47.970373+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:04.932113+00:00"
   },
   {
     "ticker": "MS",
-    "price": 167.95,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -763,12 +605,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:48.109790+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:05.220804+00:00"
   },
   {
     "ticker": "V",
-    "price": 447.08,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -776,12 +618,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:48.232076+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:05.459718+00:00"
   },
   {
     "ticker": "MA",
-    "price": 682.01,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -789,12 +631,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:48.359744+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:05.981678+00:00"
   },
   {
     "ticker": "AXP",
-    "price": 306.86,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -802,118 +644,77 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:48.521017+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:06.337530+00:00"
   },
   {
     "ticker": "BLK",
-    "price": 1141.53,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 20.2 -> 18.8 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:48.662217+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:06.585463+00:00"
   },
   {
     "ticker": "C",
-    "price": 112.05,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 112.05 dropped 8.88 from recent high 120.93 (>3.0x ATR = 7.80)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:48.828334+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:06.858644+00:00"
   },
   {
     "ticker": "SCHW",
-    "price": 95.2,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Stochastic Bearish Cross",
-        "reason": "Stochastic bearish cross in overbought zone: %K 92.8->91.5, %D 87.7->91.5 (overbought threshold 80.0)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 1,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:48.989512+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:07.126215+00:00"
   },
   {
     "ticker": "USB",
-    "price": 53.47,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 53.47 dropped 6.11 from recent high 59.58 (>3.0x ATR = 3.28)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 53.47 is 10.3% below recent high 59.58 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:49.167552+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:07.433104+00:00"
   },
   {
     "ticker": "JNJ",
-    "price": 259.13,
-    "on_ramp_signals": [
-      {
-        "name": "MACD Bullish Flip",
-        "reason": "MACD histogram flipped bullish: -0.3479 -> 0.0410",
-        "weight": 1
-      }
-    ],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 259.13 dropped 17.46 from recent high 276.59 (>3.0x ATR = 15.16)",
-        "weight": 2
-      }
-    ],
-    "on_ramp_score": 1,
-    "off_ramp_score": 2,
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:49.346409+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:07.732592+00:00"
   },
   {
     "ticker": "UNH",
-    "price": 355.21,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -922,35 +723,24 @@
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:49.493266+00:00"
+    "timestamp": "2026-12-30T02:06:08.060095+00:00"
   },
   {
     "ticker": "PFE",
-    "price": 26.72,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 26.72 dropped 2.68 from recent high 29.40 (>3.0x ATR = 1.74)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 26.72 is 9.1% below recent high 29.40 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:49.691666+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:08.358250+00:00"
   },
   {
     "ticker": "MRK",
-    "price": 138.22,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -958,12 +748,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:49.876069+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:08.653548+00:00"
   },
   {
     "ticker": "ABBV",
-    "price": 293.21,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -971,36 +761,25 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:49.991385+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:08.884570+00:00"
   },
   {
     "ticker": "LLY",
-    "price": 1346.24,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 1346.24 dropped 105.02 from recent high 1451.26 (>3.0x ATR = 92.99)",
-        "weight": 2
-      },
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 20.5 -> 19.4 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 4,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:50.163052+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:09.184826+00:00"
   },
   {
     "ticker": "TMO",
-    "price": 727.25,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1008,12 +787,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:50.303224+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:09.448906+00:00"
   },
   {
     "ticker": "ABT",
-    "price": 107.52,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1021,55 +800,38 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:50.452338+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:09.715323+00:00"
   },
   {
     "ticker": "BMY",
-    "price": 56.93,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 56.93 dropped 8.61 from recent high 65.54 (>3.0x ATR = 4.73)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 56.93 is 13.1% below recent high 65.54 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
+    "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:50.620073+00:00"
+    "timestamp": "2026-12-30T02:06:10.015780+00:00"
   },
   {
     "ticker": "GILD",
-    "price": 165.6,
-    "on_ramp_signals": [
-      {
-        "name": "Price Reclaims SMA50",
-        "reason": "Price reclaimed SMA50: 165.60 crossed above 165.14",
-        "weight": 2
-      }
-    ],
+    "price": NaN,
+    "on_ramp_signals": [],
     "off_ramp_signals": [],
-    "on_ramp_score": 2,
+    "on_ramp_score": 0,
     "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:50.748586+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:10.244469+00:00"
   },
   {
     "ticker": "AMGN",
-    "price": 474.83,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1077,237 +839,158 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:50.864615+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:10.484831+00:00"
   },
   {
     "ticker": "MDT",
-    "price": 93.56,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 20.8 -> 19.5 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:51.021570+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:10.759485+00:00"
   },
   {
     "ticker": "WMT",
-    "price": 124.33,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Price Breaks SMA50",
-        "reason": "Price broke below SMA50: 124.33 fell under 124.46",
-        "weight": 2
-      },
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 124.33 dropped 8.41 from recent high 132.74 (>3.0x ATR = 6.91)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 4,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:51.188694+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:11.049435+00:00"
   },
   {
     "ticker": "HD",
-    "price": 331.55,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 331.55 dropped 31.81 from recent high 363.36 (>3.0x ATR = 19.14)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 331.55 is 8.8% below recent high 363.36 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:51.342328+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:11.331961+00:00"
   },
   {
     "ticker": "MCD",
-    "price": 287.81,
+    "price": NaN,
     "on_ramp_signals": [
       {
-        "name": "Golden Cross",
-        "reason": "Golden Cross: SMA50 crossed above SMA200",
-        "weight": 3
-      },
-      {
         "name": "ADX Bullish Trend",
-        "reason": "ADX bullish trend: ADX 25.5 (rising from 25.2) with +DI 34.3 > -DI 18.8",
+        "reason": "ADX bullish trend: ADX 25.8 (rising from 25.5) with +DI 31.9 > -DI 17.5",
         "weight": 2
       }
     ],
     "off_ramp_signals": [],
-    "on_ramp_score": 5,
+    "on_ramp_score": 2,
     "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:51.511360+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:11.636240+00:00"
   },
   {
     "ticker": "NKE",
-    "price": 33.69,
-    "on_ramp_signals": [
-      {
-        "name": "MACD Bullish Flip",
-        "reason": "MACD histogram flipped bullish: -0.0654 -> 0.0126",
-        "weight": 1
-      }
-    ],
+    "price": NaN,
+    "on_ramp_signals": [],
     "off_ramp_signals": [],
-    "on_ramp_score": 1,
+    "on_ramp_score": 0,
     "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:51.668416+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:11.994920+00:00"
   },
   {
     "ticker": "SBUX",
-    "price": 107.89,
-    "on_ramp_signals": [
-      {
-        "name": "MACD Bullish Flip",
-        "reason": "MACD histogram flipped bullish: -0.1047 -> 0.1134",
-        "weight": 1
-      }
-    ],
+    "price": NaN,
+    "on_ramp_signals": [],
     "off_ramp_signals": [],
-    "on_ramp_score": 1,
+    "on_ramp_score": 0,
     "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:51.785373+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:12.240299+00:00"
   },
   {
     "ticker": "TGT",
-    "price": 162.17,
-    "on_ramp_signals": [
-      {
-        "name": "Stochastic Bullish Cross",
-        "reason": "Stochastic bullish cross in oversold zone: %K 11.2->14.2, %D 15.3->12.8 (oversold threshold 20.0)",
-        "weight": 1
-      }
-    ],
+    "price": NaN,
+    "on_ramp_signals": [],
     "off_ramp_signals": [
       {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 162.17 dropped 18.69 from recent high 180.86 (>3.0x ATR = 15.09)",
+        "name": "ADX Trend Fading",
+        "reason": "ADX trend fading: 20.8 -> 19.8 (below weak-trend threshold 20.0)",
         "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 162.17 is 10.3% below recent high 180.86 (threshold 8.0%)",
-        "weight": 1
       }
     ],
-    "on_ramp_score": 1,
-    "off_ramp_score": 3,
+    "on_ramp_score": 0,
+    "off_ramp_score": 2,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:51.933840+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:12.531411+00:00"
   },
   {
     "ticker": "COST",
-    "price": 1053.08,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 1053.08 dropped 65.37 from recent high 1118.45 (>3.0x ATR = 50.56)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:52.072095+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:12.781010+00:00"
   },
   {
     "ticker": "LOW",
-    "price": 219.73,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 219.73 dropped 23.75 from recent high 243.48 (>3.0x ATR = 14.46)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 219.73 is 9.8% below recent high 243.48 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:52.260249+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:13.054372+00:00"
   },
   {
     "ticker": "DIS",
-    "price": 135.3,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "RSI Overbought Reversal",
-        "reason": "RSI dropped from overbought: 72.1 -> 68.8 (threshold 70.0)",
-        "weight": 2
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 2,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:52.451262+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:13.380447+00:00"
   },
   {
     "ticker": "CMCSA",
-    "price": 27.53,
+    "price": NaN,
     "on_ramp_signals": [
       {
         "name": "ADX Bullish Trend",
-        "reason": "ADX bullish trend: ADX 28.3 (rising from 27.6) with +DI 35.0 > -DI 16.1",
+        "reason": "ADX bullish trend: ADX 28.9 (rising from 28.3) with +DI 32.5 > -DI 15.0",
         "weight": 2
       }
     ],
@@ -1317,12 +1000,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:52.600314+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:13.661181+00:00"
   },
   {
     "ticker": "PEP",
-    "price": 141.34,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1331,105 +1014,11 @@
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:52.757317+00:00"
+    "timestamp": "2026-12-30T02:06:13.985299+00:00"
   },
   {
     "ticker": "KO",
-    "price": 94.86,
-    "on_ramp_signals": [
-      {
-        "name": "Price Reclaims SMA50",
-        "reason": "Price reclaimed SMA50: 94.86 crossed above 94.78",
-        "weight": 2
-      }
-    ],
-    "off_ramp_signals": [],
-    "on_ramp_score": 2,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:52.943750+00:00"
-  },
-  {
-    "ticker": "PG",
-    "price": 175.35,
-    "on_ramp_signals": [
-      {
-        "name": "ADX Bullish Trend",
-        "reason": "ADX bullish trend: ADX 28.7 (rising from 28.0) with +DI 31.1 > -DI 14.0",
-        "weight": 2
-      }
-    ],
-    "off_ramp_signals": [],
-    "on_ramp_score": 2,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:53.123293+00:00"
-  },
-  {
-    "ticker": "CL",
-    "price": 95.72,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:53.287765+00:00"
-  },
-  {
-    "ticker": "CAT",
-    "price": 586.31,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 21.4 -> 20.0 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 2,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:53.480340+00:00"
-  },
-  {
-    "ticker": "BA",
-    "price": 161.74,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 161.74 dropped 16.06 from recent high 177.80 (>3.0x ATR = 12.67)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 161.74 is 9.0% below recent high 177.80 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 3,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:53.650284+00:00"
-  },
-  {
-    "ticker": "HON",
-    "price": 234.9,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1438,242 +1027,15 @@
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:53.832098+00:00"
+    "timestamp": "2026-12-30T02:06:14.351331+00:00"
   },
   {
-    "ticker": "UPS",
-    "price": 115.39,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:53.965419+00:00"
-  },
-  {
-    "ticker": "GE",
-    "price": 359.23,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:54.151520+00:00"
-  },
-  {
-    "ticker": "MMM",
-    "price": 189.33,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:54.323092+00:00"
-  },
-  {
-    "ticker": "RTX",
-    "price": 210.25,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:54.502063+00:00"
-  },
-  {
-    "ticker": "LMT",
-    "price": 623.61,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:54.686704+00:00"
-  },
-  {
-    "ticker": "DE",
-    "price": 639.28,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:54.846590+00:00"
-  },
-  {
-    "ticker": "UNP",
-    "price": 292.92,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:55.014917+00:00"
-  },
-  {
-    "ticker": "FDX",
-    "price": 315.96,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:55.147013+00:00"
-  },
-  {
-    "ticker": "NSC",
-    "price": 334.63,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:55.303064+00:00"
-  },
-  {
-    "ticker": "XOM",
-    "price": 161.4,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:55.482822+00:00"
-  },
-  {
-    "ticker": "CVX",
-    "price": 213.21,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:55.651508+00:00"
-  },
-  {
-    "ticker": "COP",
-    "price": 137.63,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:55.833571+00:00"
-  },
-  {
-    "ticker": "SLB",
-    "price": 47.4,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:55.986773+00:00"
-  },
-  {
-    "ticker": "EOG",
-    "price": 148.39,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:56.131644+00:00"
-  },
-  {
-    "ticker": "DVN",
-    "price": 43.41,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:56.273674+00:00"
-  },
-  {
-    "ticker": "OXY",
-    "price": 53.06,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [],
-    "on_ramp_score": 0,
-    "off_ramp_score": 0,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:56.430890+00:00"
-  },
-  {
-    "ticker": "MPC",
-    "price": 365.38,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ADX Trend Fading",
-        "reason": "ADX trend fading: 20.8 -> 19.6 (below weak-trend threshold 20.0)",
-        "weight": 2
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 2,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:56.545001+00:00"
-  },
-  {
-    "ticker": "VLO",
-    "price": 366.07,
+    "ticker": "PG",
+    "price": NaN,
     "on_ramp_signals": [
       {
-        "name": "Price Reclaims SMA50",
-        "reason": "Price reclaimed SMA50: 366.07 crossed above 365.26",
+        "name": "ADX Bullish Trend",
+        "reason": "ADX bullish trend: ADX 29.4 (rising from 28.7) with +DI 28.8 > -DI 13.0",
         "weight": 2
       }
     ],
@@ -1683,12 +1045,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "on-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:56.696696+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:14.642460+00:00"
   },
   {
-    "ticker": "PSX",
-    "price": 253.96,
+    "ticker": "CL",
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1696,31 +1058,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:56.815725+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:14.998548+00:00"
   },
   {
-    "ticker": "COIN",
-    "price": 98.08,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 98.08 is 13.7% below recent high 113.62 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 1,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:56.907729+00:00"
-  },
-  {
-    "ticker": "PLTR",
-    "price": 206.82,
+    "ticker": "CAT",
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1728,12 +1071,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:56.999222+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:15.306639+00:00"
   },
   {
-    "ticker": "SOFI",
-    "price": 13.15,
+    "ticker": "BA",
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1741,69 +1084,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.095096+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:15.667245+00:00"
   },
   {
-    "ticker": "RIVN",
-    "price": 12.71,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 12.71 is 8.9% below recent high 13.95 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 1,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.188875+00:00"
-  },
-  {
-    "ticker": "LCID",
-    "price": 2.86,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 2.86 is 14.8% below recent high 3.36 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 1,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.298998+00:00"
-  },
-  {
-    "ticker": "NIO",
-    "price": 2.54,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 2.54 is 13.0% below recent high 2.92 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 1,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.406558+00:00"
-  },
-  {
-    "ticker": "BABA",
-    "price": 83.26,
+    "ticker": "HON",
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1811,31 +1097,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.511537+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:15.962996+00:00"
   },
   {
-    "ticker": "TSM",
-    "price": 348.03,
-    "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 348.03 is 8.6% below recent high 380.68 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
-    "on_ramp_score": 0,
-    "off_ramp_score": 1,
-    "max_on_ramp_score": 15,
-    "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.634073+00:00"
-  },
-  {
-    "ticker": "ASML",
-    "price": 1402.11,
+    "ticker": "UPS",
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1843,17 +1110,69 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.753891+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:16.226650+00:00"
   },
   {
-    "ticker": "SHOP",
-    "price": 175.07,
+    "ticker": "GE",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:16.725742+00:00"
+  },
+  {
+    "ticker": "MMM",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:17.049560+00:00"
+  },
+  {
+    "ticker": "RTX",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:17.363866+00:00"
+  },
+  {
+    "ticker": "LMT",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:17.661890+00:00"
+  },
+  {
+    "ticker": "DE",
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [
       {
-        "name": "RSI Overbought Reversal",
-        "reason": "RSI dropped from overbought: 70.4 -> 64.2 (threshold 70.0)",
+        "name": "ADX Trend Fading",
+        "reason": "ADX trend fading: 20.1 -> 19.1 (below weak-trend threshold 20.0)",
         "weight": 2
       }
     ],
@@ -1862,32 +1181,320 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "off-ramp",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:57.845330+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:17.944333+00:00"
+  },
+  {
+    "ticker": "UNP",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:18.219074+00:00"
+  },
+  {
+    "ticker": "FDX",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:18.475536+00:00"
+  },
+  {
+    "ticker": "NSC",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:18.751799+00:00"
+  },
+  {
+    "ticker": "XOM",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:19.064829+00:00"
+  },
+  {
+    "ticker": "CVX",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:19.363160+00:00"
+  },
+  {
+    "ticker": "COP",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:19.654678+00:00"
+  },
+  {
+    "ticker": "SLB",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:19.930067+00:00"
+  },
+  {
+    "ticker": "EOG",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:20.190568+00:00"
+  },
+  {
+    "ticker": "DVN",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:20.468488+00:00"
+  },
+  {
+    "ticker": "OXY",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:20.744858+00:00"
+  },
+  {
+    "ticker": "MPC",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:20.992822+00:00"
+  },
+  {
+    "ticker": "VLO",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:21.287950+00:00"
+  },
+  {
+    "ticker": "PSX",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:21.529338+00:00"
+  },
+  {
+    "ticker": "COIN",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:21.741917+00:00"
+  },
+  {
+    "ticker": "PLTR",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:21.954233+00:00"
+  },
+  {
+    "ticker": "SOFI",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:22.168767+00:00"
+  },
+  {
+    "ticker": "RIVN",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:22.387892+00:00"
+  },
+  {
+    "ticker": "LCID",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:22.595363+00:00"
+  },
+  {
+    "ticker": "NIO",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:22.806568+00:00"
+  },
+  {
+    "ticker": "BABA",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:23.104266+00:00"
+  },
+  {
+    "ticker": "TSM",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:23.358443+00:00"
+  },
+  {
+    "ticker": "ASML",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:23.670481+00:00"
+  },
+  {
+    "ticker": "SHOP",
+    "price": NaN,
+    "on_ramp_signals": [],
+    "off_ramp_signals": [],
+    "on_ramp_score": 0,
+    "off_ramp_score": 0,
+    "max_on_ramp_score": 15,
+    "max_off_ramp_score": 16,
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:23.880629+00:00"
   },
   {
     "ticker": "UBER",
-    "price": 60.86,
+    "price": NaN,
     "on_ramp_signals": [],
-    "off_ramp_signals": [
-      {
-        "name": "ATR Volatility Stop",
-        "reason": "ATR volatility stop: price 60.86 dropped 6.23 from recent high 67.09 (>3.0x ATR = 5.27)",
-        "weight": 2
-      },
-      {
-        "name": "Trailing Stop Breach",
-        "reason": "Trailing stop breached: price 60.86 is 9.3% below recent high 67.09 (threshold 8.0%)",
-        "weight": 1
-      }
-    ],
+    "off_ramp_signals": [],
     "on_ramp_score": 0,
-    "off_ramp_score": 3,
+    "off_ramp_score": 0,
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
-    "signal_type": "off-ramp",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:57.957624+00:00"
+    "signal_type": "neutral",
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:24.100101+00:00"
   },
   {
     "ticker": "ROKU",
@@ -1900,11 +1507,11 @@
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
     "trend_regime": "transitional",
-    "timestamp": "2026-12-29T03:55:58.048261+00:00"
+    "timestamp": "2026-12-30T02:06:24.313002+00:00"
   },
   {
     "ticker": "SNOW",
-    "price": 302.31,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1912,12 +1519,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:58.144212+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:24.591113+00:00"
   },
   {
     "ticker": "DDOG",
-    "price": 194.53,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1925,12 +1532,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bearish",
-    "timestamp": "2026-12-29T03:55:58.238944+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:24.808619+00:00"
   },
   {
     "ticker": "NET",
-    "price": 393.82,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1938,12 +1545,12 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:58.342023+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:25.027500+00:00"
   },
   {
     "ticker": "CRWD",
-    "price": 259.28,
+    "price": NaN,
     "on_ramp_signals": [],
     "off_ramp_signals": [],
     "on_ramp_score": 0,
@@ -1951,7 +1558,7 @@
     "max_on_ramp_score": 15,
     "max_off_ramp_score": 16,
     "signal_type": "neutral",
-    "trend_regime": "bullish",
-    "timestamp": "2026-12-29T03:55:58.439321+00:00"
+    "trend_regime": "transitional",
+    "timestamp": "2026-12-30T02:06:25.245564+00:00"
   }
 ]
